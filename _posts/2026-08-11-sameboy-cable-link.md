@@ -30,7 +30,7 @@ The final result is a local build of SameBoy with networked Link Cable support.
 This is just something I built and played with locally. It's not the version distributed through the App Store.
 
 You can see what I built and the changes here:
-https://github.com/auycro/SameBoy/blob/networked-link-cable-bgb/what-auycro-built.md
+[what-auycro-built.md](https://github.com/auycro/SameBoy/blob/networked-link-cable-bgb/what-auycro-built.md)
 
 ![SameBoy menu](/assets/20260811/menu.png)
 ![SameBoy menu](/assets/20260811/pokemon-club.png)
