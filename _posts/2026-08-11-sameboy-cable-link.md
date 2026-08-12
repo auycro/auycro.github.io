@@ -20,7 +20,14 @@ Of course, it wasn't as simple as it sounds. LOL.
 I basically went back and forth between the two projects, checking how the Link Cable communication worked, changing the implementation, building it, running it, finding something broken, and then doing it again.
 A lot of the process was basically:
 
-Change something → build → test → tcpdump → find packet → figure out what's wrong → change something again.
+```mermaid
+flowchart LR
+    A["🤖 1. CLAUDE<br/><br/>• Change something<br/>• Build"]
+    B["👤 2. HUMAN<br/><br/>• Test in-game<br/>• tcpdump → Wireshark<br/>• Create tcp.log"]
+    C["🤖 3. CLAUDE<br/><br/>• Find packet<br/>• Figure out what's wrong"]
+
+    A --> B --> C --> A
+```
 
 tcpdump was especially useful because I could actually see the network traffic while testing the Link Cable communication.
 
