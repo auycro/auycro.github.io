@@ -18,10 +18,9 @@ Claude wrote most of the code. I mostly answered questions and said "start". Her
 I used Claude Design for the screens, the share cards and the mascot: a penguin with a magnifier and tally marks on its belly.
 <!-- check: describe in your own words how you used Claude Design (prompts, how many tries) -->
 
-<img src="/assets/20261121/design-overview.png" alt="Claude Design mockups" width="50%" style="display: block; margin: auto;">
+<img src="/assets/20261121/design-overview.jpg" alt="Claude Design mockups" width="50%" style="display: block; margin: auto;">
 
 <img src="/assets/20261121//design-share-cards.jpg" alt="Share cards" width="50%" style="display: block; margin: auto;">
-
 
 The mockups were good enough to build from. But they showed things the app couldn't honestly do:
 
