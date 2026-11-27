@@ -11,16 +11,17 @@ It's live here: [find-me-penguin.vercel.app](https://find-me-penguin.vercel.app/
 
 Claude wrote most of the code. I mostly answered questions and said "start". Here are the things I actually learned.
 
-![Find Me Penguin on my iPhone](/assets/20261121/app-iphone-result.jpg)
+<img src="/assets/20261121/app-iphone-result.jpg" alt="Find Me Penguin on iPhone" width="50%" style="display: block; margin: auto;">
 
 ### 1. Claude Design gives you screens, not constraints
 
 I used Claude Design for the screens, the share cards and the mascot: a penguin with a magnifier and tally marks on its belly.
 <!-- check: describe in your own words how you used Claude Design (prompts, how many tries) -->
 
-![Claude Design mockups](/assets/20261121/design-overview.jpg)
+<img src="/assets/20261121/design-overview.png" alt="Claude Design mockups" width="50%" style="display: block; margin: auto;">
 
-![Share cards](/assets/20261121/design-share-cards.jpg)
+<img src="/assets/20261121//design-share-cards.jpg" alt="Share cards" width="50%" style="display: block; margin: auto;">
+
 
 The mockups were good enough to build from. But they showed things the app couldn't honestly do:
 
@@ -58,7 +59,7 @@ Things that bit me:
 - Next.js tried to pre-render my private stats route at build time, which would have frozen its answer. It had to be forced to run per request.
 - Use a dedicated API key with a spend limit ($5 for me), and keep keys out of chats.
 
-![Request flow](/assets/20261121/diagram-request-flow.png)
+<img src="/assets/20261121/diagram-request-flow.png" alt="Request flow" width="50%" style="display: block; margin: auto;">
 
 ### 3. Haiku for image tasks
 
@@ -78,7 +79,7 @@ Before trusting it I made 15 test photos with the right answers: 9 with penguins
 
 So the app says "20+" with a confused mascot and doesn't draw any marks above 20. Pretending to be exact would be worse than admitting it.
 
-![Zero penguins](/assets/20261121/app-zero.jpg)
+<img src="/assets/20261121/app-zero.jpg" alt="Zero penguins" width="50%" style="display: block; margin: auto;">
 
 Haiku is cheap. By list price I'd estimate roughly a tenth of a cent per photo. I haven't measured it yet.
 <!-- check: replace with the real number once you've looked at your Anthropic usage page -->
